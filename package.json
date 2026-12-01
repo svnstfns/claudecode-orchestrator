@@ -26,7 +26,7 @@
   "homepage": "https://github.com/darrenapfel/claudecode-orchestrator#readme",
   "dependencies": {
     "express": "^5.1.0",
-    "uuid": "^11.1.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@types/express": "^5.0.3",
@@ -37,7 +37,7 @@
     "@types/uuid": "^10.0.0",
     "jest": "^30.0.3",
     "nodemon": "^3.1.10",
-    "sqlite3": "^5.1.7",
+    "sqlite3": "^6.0.1",
     "supertest": "^7.1.1",
     "ts-jest": "^29.4.0",
     "ts-node": "^10.9.2",
